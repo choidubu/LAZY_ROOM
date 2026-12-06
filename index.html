@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LAZY ROOM</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- 헤더 -->
+        <header class="header">
+            <h1 class="logo">LAZY ROOM</h1>
+            <p class="header-text">나만의 공간에서 천천히 쉬어가세요.</p>
+        </header>
+
+
+        <!-- 테마 선택 영역 -->
+        <section class="theme-section">
+
+            <div class="section-title">
+                <p class="eyebrow">나만의 휴식 시간</p>
+                <h2>오늘은 어떤 공간에서 쉬고 싶나요?</h2>
+                <p>마음에 드는 분위기를 선택하고 잠시 쉬어가세요.</p>
+            </div>
+
+
+            <div class="theme-grid">
+
+                <!-- JAZZ -->
+                <button class="theme-card" data-theme="jazz">
+                    <div class="theme-image jazz"></div>
+                    <div class="theme-info">
+                        <h3>JAZZ</h3>
+                        <p>잔잔한 재즈와 함께하는 저녁</p>
+                    </div>
+                </button>
+
+
+                <!-- FOREST -->
+                <button class="theme-card" data-theme="forest">
+                    <div class="theme-image forest"></div>
+                    <div class="theme-info">
+                        <h3>FOREST</h3>
+                        <p>숲속에서 들려오는 자연의 소리</p>
+                    </div>
+                </button>
+
+
+                <!-- FIREPLACE -->
+                <button class="theme-card" data-theme="fireplace">
+                    <div class="theme-image fireplace"></div>
+                    <div class="theme-info">
+                        <h3>FIREPLACE</h3>
+                        <p>따뜻한 불멍과 장작 타는 소리</p>
+                    </div>
+                </button>
+
+
+                <!-- RAIN -->
+                <button class="theme-card" data-theme="rain">
+                    <div class="theme-image rain"></div>
+                    <div class="theme-info">
+                        <h3>RAIN</h3>
+                        <p>창밖으로 내리는 빗소리</p>
+                    </div>
+                </button>
+
+
+                <!-- LIBRARY -->
+                <button class="theme-card" data-theme="library">
+                    <div class="theme-image library"></div>
+                    <div class="theme-info">
+                        <h3>LIBRARY</h3>
+                        <p>고요한 공간에서 즐기는 나만의 시간</p>
+                    </div>
+                </button>
+
+
+                <!-- OCEAN -->
+                <button class="theme-card" data-theme="ocean">
+                    <div class="theme-image ocean"></div>
+                    <div class="theme-info">
+                        <h3>OCEAN</h3>
+                        <p>마음을 편안하게 해주는 파도 소리</p>
+                    </div>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- 재생 화면 -->
+        <section class="player-section" id="playerSection" hidden>
+
+            <button class="back-button" id="backButton">
+                ← 테마 선택으로 돌아가기
+            </button>
+
+            <div class="player-image" id="playerImage">
+
+                <div class="player-overlay">
+                    <p class="eyebrow" id="playerEyebrow">나만의 휴식 시간</p>
+                    <h2 id="playerTitle">JAZZ</h2>
+                </div>
+
+            </div>
+
+            <div class="player-controls">
+
+                <button id="playButton">재생</button>
+                <button id="stopButton">정지</button>
+                <button id="timerButton">타이머</button>
+
+            </div>
+
+        </section>
+
+
+        <!-- 푸터 -->
+        <footer class="footer">
+            <p>© 2026 LAZY ROOM</p>
+        </footer>
+
+    </main>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
